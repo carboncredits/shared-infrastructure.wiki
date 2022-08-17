@@ -1,0 +1,105 @@
+# Sherwood info
+
+This page is a list of notes about how sherwood is set up, with the idea that at some point some or all of this will be automated. If you do any admin on sherwood, please try keep this page up to date.
+
+If you want access to sherwood, please get in touch with mwd24@cam… with description of why/who can vouch for you (e.g., your supervisor), your CRSid, and an ssh public key, and a note of any packages not already added that you need.
+
+## OS Version:
+
+- Ubuntu 22.04 LTS
+
+## User setup
+
+Users added via:
+
+```bash
+useradd -d /home/[csrid] -s /bin/bash -m [csrid]
+usermod -a -G maps-priv [csrid]
+chmod 755 /home/[csrid]
+```
+
+## Packages added:
+
+Repositories added to apt:
+
+- [download.docker.com](http://download.docker.com/) 
+- [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
+
+Packages added via apt (and who requested them first)
+
+- [containerd.io](http://containerd.io/)
+- docker-ce
+- docker-ce-cli 
+- docker-compose-plugin
+- duf
+- gdal-bin
+- gdal-data
+- git
+- golang-1.18 
+- libgdal-dev
+- libgtk-3-0 
+- jq 
+- mosh
+- openJDK 
+- parallel
+- postgis 
+- python3-pip 
+- tree 
+- unzip 
+- x11-apps
+- xdu
+- zsh 
+
+Packages added system wide via pip:
+
+- virtualenv 
+
+Packages added manually from source:
+
+- https://github.com/carboncredits/littlejohn 
+
+## Hardware:
+
+- AMD EPYC 7702 64-Core Processor
+- 1 TB RAM
+- [https://www.gigabyte.com/Enterprise/Rack-Server/R182-Z91-rev-100](https://www.gigabyte.com/Enterprise/Rack-Server/R182-Z91-rev-100)
+
+## Storage:
+
+- / - includes /home, just 100GB
+- /maps - primary data storage, 150TB
+
+## Docker usage:
+
+Docker is installed, but not expected to be run as root for security reasons, instead it is setup to run as the user who needs to run it (aka, it is setup rootless [[as per these instructions](https://docs.docker.com/engine/security/rootless/)](https://docs.docker.com/engine/security/rootless/)). This means that you need to run a couple of steps before you can use Docker:
+
+- There is a one-time setup command you must run:
+
+```bash
+ $ /usr/bin/dockerd-rootless-setuptool.sh install
+```
+
+- Once this has run, it will tell you to set a couple of environment variables (as example below). Please add these to your .bashrc (or whatever shell you use regular). It is important that you don’t copy the below, as the user ID number is custom to you!
+
+```bash
+...
+[INFO] Creating CLI context "rootless"
+Successfully created context "rootless"
+
+[INFO] Make sure the following environment variables are set (or add them to ~/.bashrc):
+
+export PATH=/usr/bin:$PATH
+export DOCKER_HOST=unix:///run/user/10xx/docker.sock
+```
+
+- Each time you want to use docker you’ll need to run this command (technically you only need to do this if sherwood has been restarted, but there’s not downside to running it each time):
+
+```bash
+$ systemctl —-user start docker.service
+```
+
+- Now you should be able to run docker images as usual:
+
+```bash
+$ docker run hello-world
+```
