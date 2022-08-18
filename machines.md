@@ -24,6 +24,7 @@ Repositories added to apt:
 
 - [download.docker.com](http://download.docker.com/) 
 - [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
+- [https://cloud.r-project.org/bin/linux/ubuntu](https://cran.r-project.org/bin/linux/ubuntu/fullREADME.html#installing-r)
 
 Packages added via apt (and who requested them first)
 
@@ -44,6 +45,7 @@ Packages added via apt (and who requested them first)
 - parallel
 - postgis 
 - python3-pip 
+- r-base
 - tree 
 - unzip 
 - x11-apps
