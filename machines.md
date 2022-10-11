@@ -58,6 +58,7 @@ Packages added via apt (and who requested them first)
 - postgis 
 - python3-pip 
 - r-base
+- tmpreaper
 - tree 
 - unzip 
 - x11-apps
