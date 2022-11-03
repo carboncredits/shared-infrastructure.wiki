@@ -29,6 +29,7 @@ Repositories added to apt:
 Packages added via apt (and who requested them first)
 
 - [containerd.io](http://containerd.io/)
+- cmake
 - docker-ce
 - docker-ce-cli 
 - docker-compose-plugin
