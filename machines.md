@@ -74,6 +74,10 @@ Packages added manually from source:
 
 - https://github.com/carboncredits/littlejohn 
 
+Packages added manually from deb:
+
+- https://github.com/ClementTsang/bottom
+
 ## Hardware:
 
 - AMD EPYC 7702 64-Core Processor
