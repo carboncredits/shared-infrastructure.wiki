@@ -37,6 +37,7 @@ Packages added via apt (and who requested them first)
 - gdal-bin
 - gdal-data
 - git
+- git-lfs
 - golang-1.18 
 - grass
 - libarchive-dev
