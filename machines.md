@@ -40,6 +40,7 @@ Packages added via apt (and who requested them first)
 - git-lfs
 - golang-1.18 
 - grass
+- ipmitool
 - libarchive-dev
 - libgdal-dev
 - ibgmp3-dev
