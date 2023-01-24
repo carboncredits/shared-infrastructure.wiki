@@ -34,8 +34,7 @@ Packages added via apt (and who requested them first)
 - docker-ce-cli 
 - docker-compose-plugin
 - duf
-- gdal-bin
-- gdal-data
+- gdb
 - git
 - git-lfs
 - golang-1.18 
@@ -62,7 +61,8 @@ Packages added via apt (and who requested them first)
 - python3-pip 
 - r-base
 - tmpreaper
-- tree 
+- tree
+- unrar
 - unzip 
 - x11-apps
 - xdu
@@ -74,7 +74,8 @@ Packages added system wide via pip:
 
 Packages added manually from source:
 
-- https://github.com/carboncredits/littlejohn 
+- https://github.com/OSGeo/GDAL
+- https://github.com/carboncredits/littlejohn
 
 Packages added manually from deb:
 
