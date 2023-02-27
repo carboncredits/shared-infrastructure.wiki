@@ -126,3 +126,7 @@ $ systemctl —-user start docker.service
 ```bash
 $ docker run hello-world
 ```
+
+## Miniconda
+
+Miniconda is used by several people in the group, which is great, but by default it'll install a lot of things in your home directory, which is less good. If you install miniconda please do so using /maps/[username]/miniconda3 rather than /home/[username]/miniconda3. This has the advantage that as we add more machines other than sherwood, you'll be able to access your conda environments from the other machines just by copying your .bashrc across.
