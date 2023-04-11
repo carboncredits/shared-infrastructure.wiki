@@ -25,6 +25,7 @@ Repositories added to apt:
 - [download.docker.com](http://download.docker.com/) 
 - [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
 - [https://cloud.r-project.org/bin/linux/ubuntu](https://cran.r-project.org/bin/linux/ubuntu/fullREADME.html#installing-r)
+- [cloud.google.com](https://cloud.google.com/sdk/docs/install#deb)
 
 Packages added via apt (and who requested them first)
 
@@ -37,6 +38,7 @@ Packages added via apt (and who requested them first)
 - gdb
 - git
 - git-lfs
+- google-cloud-cli
 - golang-1.18 
 - grass
 - ipmitool
