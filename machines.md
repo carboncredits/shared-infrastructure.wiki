@@ -35,6 +35,7 @@ Packages added via apt (and who requested them first)
 - docker-ce-cli 
 - docker-compose-plugin
 - duf
+- fish
 - gdb
 - git
 - git-lfs
@@ -60,7 +61,8 @@ Packages added via apt (and who requested them first)
 - openJDK 
 - parallel
 - postgis 
-- python3-pip 
+- python3-pip
+- qgis
 - r-base
 - tmpreaper
 - tree
