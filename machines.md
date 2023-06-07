@@ -122,7 +122,7 @@ export DOCKER_HOST=unix:///run/user/10xx/docker.sock
 - Each time you want to use docker you’ll need to run this command (technically you only need to do this if sherwood has been restarted, but there’s not downside to running it each time):
 
 ```bash
-$ systemctl —-user start docker.service
+$ systemctl --user start docker.service
 ```
 
 - Now you should be able to run docker images as usual:
