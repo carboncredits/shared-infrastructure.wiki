@@ -1,4 +1,4 @@
 Welcome to the shared-infrastructure wiki!
 
-* [Sherwood details](machines/sherwood)
+* [Cluster details](machines/sherwood)
 * [Shared data library](data)
