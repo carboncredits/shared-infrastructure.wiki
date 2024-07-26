@@ -1,8 +1,10 @@
-# Sherwood info
+# Compute cluster info
 
-This page is a list of notes about how sherwood is set up, with the idea that at some point some or all of this will be automated. If you do any admin on sherwood, please try keep this page up to date.
+This page is a list of notes about how the machines we have available are set up, with the idea that at some point some or all of this will be automated. If you do any admin on any of the machines, please try keep this page up to date.
 
-If you want access to sherwood, please get in touch with mwd24@cam… with description of why/who can vouch for you (e.g., your supervisor), your CRSid, and an ssh public key, and a note of any packages not already added that you need.
+We currently have two generally accessible machines, `sherwood` and `kinabalu` - both have similar specs, but kinabalu also has a GPU. We also have a number of other machines that we can provide access to for specific projects/deadlines on a case by case basis. 
+
+If you want access to our machines, please get in touch with mwd24@cam… with description of why/who can vouch for you (e.g., your supervisor), your CRSid, and an ssh public key, and a note of any packages not already added that you need.
 
 ## OS Version:
 
