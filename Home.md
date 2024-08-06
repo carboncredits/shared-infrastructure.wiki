@@ -1,4 +1,4 @@
 Welcome to the shared-infrastructure wiki!
 
-* [Cluster details](machines/Cluster-machines)
+* [Cluster details](Cluster-machines)
 * [Shared data library](data)
