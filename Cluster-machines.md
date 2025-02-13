@@ -95,8 +95,11 @@ Packages added manually from deb:
 
 ## Storage:
 
-- / - includes /home, just 100GB
-- /maps - primary data storage, 150TB
+- / - includes /home, just 100GB, so please limit your usage to 5GB or so
+- /scratch - local storage for work in progress, 15TB
+- /maps - networked storage for primary data (GEDI, JRC, etc), 150TB
+
+When working please put your geospatial data for your project on /scratch whilst working, and on /maps for any primary source data or final published results.
 
 ## Docker usage:
 
